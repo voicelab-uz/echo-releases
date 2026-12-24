@@ -5,6 +5,16 @@
     <link>https://raw.githubusercontent.com/voicelab-uz/echo-releases/main/stable/appcast.xml</link>
     <description>Echo for macOS</description>
     <item>
+      <title>Echo 1.4.0</title>
+      <sparkle:version>131</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 24 Dec 2026 12:58:11 +0000</pubDate>
+      <sparkle:releaseNotesLink sparkle:edSignature="PTF381fuxpELKomLu7eobxLIY/j+80zY0R8FWCELtouMCCVPj5RNnHkk4xoxSyPJarQH6Loy+2cq4ONfhp9kAA==" sparkle:length="327">https://github.com/voicelab-uz/echo-releases/releases/download/stable-1.4.0-131/release-notes.html</sparkle:releaseNotesLink>
+      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+      <enclosure url="https://github.com/voicelab-uz/echo-releases/releases/download/stable-1.4.0-131/Echo-1.4.0-131-universal.dmg" length="17615639" type="application/octet-stream" sparkle:edSignature="LaF2Uf3tsCgvJv7cMskovXSd99nJtEkPWhiten7yUQbKXdIbF+HEq/Kojr1ZrYJ96lpuTp0X+cpeFYg5dgr7Dg==" />
+    </item>
+    <item>
       <title>Echo 1.3.1</title>
       <sparkle:version>130</sparkle:version>
       <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
@@ -24,19 +34,9 @@
       <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
       <enclosure url="https://github.com/voicelab-uz/echo-releases/releases/download/stable-1.3.0-127/Echo-1.3.0-127-universal.dmg" length="17541004" type="application/octet-stream" sparkle:edSignature="28Anf2tipTh83EaKQ1Vr3nlXEaQPlwPNgDg//SZ1n5lEvm33XM1A/rSIQTEiR6v/hbjLeVnCNq/KvJGQQQvLAA==" />
     </item>
-    <item>
-      <title>Echo 1.2.1</title>
-      <sparkle:version>125</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <pubDate>Mon, 23 Nov 2026 14:29:09 +0000</pubDate>
-      <sparkle:releaseNotesLink sparkle:edSignature="YE90I9y3+1RUxIZHTmBSFqPhsQhDMJPFeiKP+M3BGTMo94GCTXpstIHxaYs+TQvH/vroigA4FGGQ1KF0ZGaYDw==" sparkle:length="351">https://github.com/voicelab-uz/echo-releases/releases/download/stable-1.2.1-125/release-notes.html</sparkle:releaseNotesLink>
-      <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
-      <enclosure url="https://github.com/voicelab-uz/echo-releases/releases/download/stable-1.2.1-125/Echo-1.2.1-125-universal.dmg" length="12827090" type="application/octet-stream" sparkle:edSignature="kUp2jxpgomqX1FIAy4+G7Xlke5lULEQOw2ZWag0HogiG7hp93kONBPBE6buPswGlhA057WtR+VA0FF1WUJFICg==" />
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: yrOEfq424/GVjQekTwAT/xa59vo5waBr1WwL8c2LLSM75wYVlQ4+dl/k8KHDgYbiG8yxy/RhOmVDJk6o4o63Bw==
+edSignature: E1SScY7obpuK4aJ/FYdNRrc54sU65XZn5PTgVlHdtJ1/qYgUq8FUJUmCWhBQlRlG7qPxQ+fSmxT78R8n7co3AQ==
 length: 3232
 -->
